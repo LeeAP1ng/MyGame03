@@ -1,0 +1,6 @@
+.godot/
+.cursor/
+assets_backup_orig/
+.DS_Store
+*.tmp
+*.log
